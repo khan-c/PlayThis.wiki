@@ -13,7 +13,7 @@
 ***
 ## Dashboard / Profile
 * `PlaylistsIndexContainer` / `ProfilesIndexContainer`
-  * `PlaylistsIndex`
+  * `PlaylistsIndex` // Can be reused
     * `PlaylistsIndexItem`
 
 ***
@@ -28,7 +28,7 @@
   * `PlaylistForm`
 
 ***
-## Item Search
+## Item Search // Could initially just coincide with the PlaylistContainer
 * `SearchResultsIndexContainer`
   * `SearchResultsIndex`
     * `SearchResultsIndexItem`
