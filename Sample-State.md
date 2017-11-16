@@ -1,5 +1,5 @@
 # Sample State
-`
+```
 {
   entities: {
     playlists: {
@@ -61,4 +61,4 @@
     img_url: "floppy_ears.jpg"
   }
 }
-`
+```
