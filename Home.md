@@ -2,7 +2,7 @@ Welcome to the PlayThis wiki!
 
 # PlayThis Design Documents
 
-* MVP list
++ [MVP list](MVP List)
 * Database Schema
 * Routes
 * Sample State
