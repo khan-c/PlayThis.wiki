@@ -4,7 +4,7 @@ Welcome to the PlayThis wiki!
 [PlayThis]()
 + [MVP List](https://github.com/khan-c/PlayThis/wiki/MVP-List)
 + [Database Schema](https://github.com/khan-c/PlayThis/wiki/Database-Schema)
-* Routes
++ [Routes](https://github.com/khan-c/PlayThis/wiki/Routes)
 * Sample State
 * Component Heirarchy
 * Wireframes
