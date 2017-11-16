@@ -18,7 +18,7 @@
 
 ***
 ## Item Search
-* `SearchResultsIndexContainer // This could just initially just go with the playlist container`
+* `SearchResultsIndexContainer` // This could just initially just go with the playlist container
   * `SearchResultsIndex`
     * `SearchResultsIndexItem`
 
