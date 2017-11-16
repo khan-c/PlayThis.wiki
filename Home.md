@@ -7,4 +7,4 @@ Welcome to the PlayThis wiki!
 + [Routes](https://github.com/khan-c/PlayThis/wiki/Routes)
 + [Sample State](https://github.com/khan-c/PlayThis/wiki/Sample-State)
 + [Component Hierarchy](https://github.com/khan-c/PlayThis/wiki/Component-Hierarchy)
-* Wireframes
++ [Wireframes](https://github.com/khan-c/PlayThis/wiki/Wireframes)
