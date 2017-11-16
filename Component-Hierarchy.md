@@ -1,6 +1,6 @@
 # Component Hierarchy
 ## General
 * App
- * NavBar
+* * NavBar
  * MainPage
  * Footer
