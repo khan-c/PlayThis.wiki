@@ -6,5 +6,5 @@ Welcome to the PlayThis wiki!
 + [Database Schema](https://github.com/khan-c/PlayThis/wiki/Database-Schema)
 + [Routes](https://github.com/khan-c/PlayThis/wiki/Routes)
 + [Sample State](https://github.com/khan-c/PlayThis/wiki/Sample-State)
-* Component Heirarchy
++ [Component Hierarchy](https://github.com/khan-c/PlayThis/wiki/Component-Hierarchy)
 * Wireframes
