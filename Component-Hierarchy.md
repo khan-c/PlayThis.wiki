@@ -5,7 +5,8 @@
   * `MainPage`
   * `PlayBar`
 ***
-## Session Form
+## Splash Page / Session Form
+* `Splash`
 * `SessionFormContainer`
   * `SessionForm`
 
