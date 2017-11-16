@@ -17,6 +17,12 @@
     * `PlaylistsIndexItem`
 
 ***
+## Item Search
+* `SearchResultsIndexContainer` // This could just initially just go with the playlist container
+  * `SearchResultsIndex`
+    * `SearchResultsIndexItem`
+
+***
 ## Playlist Show
 * `PlaylistShowContainer`
   * `SongsIndex`
@@ -26,12 +32,6 @@
 ## Playlist Form
 * `PlaylistFormContainer`
   * `PlaylistForm`
-
-***
-## Item Search // Could initially just coincide with the PlaylistContainer
-* `SearchResultsIndexContainer`
-  * `SearchResultsIndex`
-    * `SearchResultsIndexItem`
 
 ***
 ## Playback
