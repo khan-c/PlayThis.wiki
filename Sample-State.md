@@ -83,7 +83,12 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    sign-up: ["Username cannot be blank", "Username already taken", "Password must be 6 or more characters", "Password cannot be blank"],
+    sign-up: [
+      "Username cannot be blank", 
+      "Username already taken", 
+      "Password must be 6 or more characters", 
+      "Password cannot be blank"
+    ],
     playlistForm: ["Title cannot be blank"],
     playback: ["Error while playing song."]
   },
