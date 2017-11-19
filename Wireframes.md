@@ -1,3 +1,3 @@
 # Wireframes
 ## Splash Page
-![splash](splash)
+![splash](docs/wireframes/splash)
