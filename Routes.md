@@ -1,11 +1,11 @@
 # PlayThis Routes
 ## Frontend Routes
+* `/splash`
 * `/login`
 * `/signup`
 * `/browse`
 * `/user/:userId`
-* `/user/:userId/playlist/:playlistId`
-* `/user/:userId/playlist/new`
+* `/playlist/:playlistId`
 * `/search`
 * `/search/results`
 
