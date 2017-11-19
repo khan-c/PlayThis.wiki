@@ -27,12 +27,12 @@
 |------------------|-------------|-------------------------------|
 |`id`              |integer      |not null, primary key          |
 |`title`           |string       |not null, indexed              |
-|`artist_id`       |integer      |not null, indexed, foreign key | // maybe
-|`album_id`        |integer      |not null, indexed, foreign key | // maybe
+|`artist_id`       |integer      |not null, indexed, foreign key |
+|`album_id`        |integer      |not null, indexed, foreign key |
 |`song_url`        |string       |not null                       |
 |`created_at`      |datetime     |not null                       |
 |`updated_at`      |datetime     |not null                       |
-* `artist_id` and `album_id` would require another table (or artists and albums could be implemented as playlists themselves)
+* optional: `artist_id` and `album_id` would require another table (or artists and albums could be implemented as playlists themselves)
 
 ## `follows`
 |**column**        |**data type**|**details**                    |
