@@ -81,11 +81,13 @@
       1: {
         id: 1,
         user_id: 1,
+        follow_type: playlist,
         playlist_id: 3
       },
       2: {
         id: 2,
         user_id: 4,
+        follow_type: user,
         friend_id: 5
       }
     }
