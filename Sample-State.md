@@ -76,36 +76,49 @@
         img_url: "blue_man_high_five.jpg",
         current_user_follows: true
       }
+    },
+    follows: {
+      1: {
+        id: 1,
+        user_id: 1,
+        playlist_id: 3
+      },
+      2: {
+        id: 2,
+        user_id: 4,
+        friend_id: 5
+      }
     }
   },
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    sign-up: [
+    sessionErrors: [
+      "Incorrect username/password combination",
       "Username cannot be blank", 
       "Username already taken", 
       "Password must be 6 or more characters", 
       "Password cannot be blank"
     ],
-    playlistForm: ["Title cannot be blank"],
-    playback: ["Error while playing song."]
+    playlistFormErrors: ["Title cannot be blank"],
+    playbackErrors: ["Error while playing song."]
   },
   session: {
     current_user: {
       id: 57,
       username: "puppyhead",
       img_url: "floppy_ears.jpg"
-      friends_id: [1,5,6],
-      followed_playlists_id: [5,43,15,7,9]
+      friend_ids: [1,5,6],
+      followed_playlist_ids: [5,43,15,7,9]
     }
   },
   playback: {
     currently_playing_id: 2,
-    current_playback_time: 57 seconds,
+    current_song_duration: 194,
+    current_playback_time: 57,
     play_queue: [1,4,67],
-    play_status: "PLAYING"
+    play_status: "PLAYING" ["PLAYING", "PAUSED", "LOADING"]
   }
 }
 ```
