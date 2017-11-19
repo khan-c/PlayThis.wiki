@@ -9,16 +9,19 @@
 * `Splash`
 * `SessionFormContainer`
   * `SessionForm`
+* `UserFormContainer`
+  * `UserForm`
 
 ***
-## Dashboard / Profile
+## Dashboard / User Profile
 * `PlaylistsIndexContainer` / `ProfilesContainer`
   * `PlaylistsIndex` // Can be reused
     * `PlaylistsIndexItem`
 
 ***
 ## Item Search
-* `SearchResultsIndexContainer` // This could just initially just go with the playlist container
+* `SearchContainer`
+  * `SearchForm`
   * `SearchResultsIndex`
     * `SearchResultsIndexItem`
 
