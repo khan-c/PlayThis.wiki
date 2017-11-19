@@ -39,8 +39,9 @@
 |------------------|-------------|-------------------------------|
 |`id`              |integer      |not null, primary key          |
 |`user_id`         |integer      |not null, indexed, foreign key |
-|`follow_type`     |string       |not null, indexed              |
+|`follow_type`     |string       |not null                       |
 |`followed_id`     |integer      |not null, indexed, foreign key |
 |`created_at`      |datetime     |not null                       |
 |`updated_at`      |datetime     |not null                       |
 * `followed_id` references either `users` or `playlists`
+* `followed_type` references either `users` or `playlists`
