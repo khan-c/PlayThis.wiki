@@ -1,3 +1,15 @@
 # Wireframes
 ## Splash Page
-![splash](docs/wireframes/splash)
+![splash](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/splash.png)
+## Login Page
+![login-page](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/Login%20Form.png)
+## Sign Up Page
+![signup-page](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/Sign%20Up%20Form.png)
+## Main Page
+![main-page](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/Main%20Page.png)
+## User Page
+![user-page](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/Profile%20page.png)
+## Search Page
+![search-page](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/Search.png)
+## Search Results
+![search-results](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/Search%20results.png)
