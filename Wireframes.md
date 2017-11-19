@@ -14,7 +14,7 @@
 ## Add to Playlist
 ![add-to-playlist-modal](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/Add%20to%20Playlist%20Modal.png)
 ## User Page
-![user-page](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/Profile%20page.png)
+![user-page](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/User%20page.png)
 ## Search Page
 ![search-page](https://github.com/khan-c/PlayThis/blob/master/docs/wireframes/Search.png)
 ## Search Results
