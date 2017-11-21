@@ -22,10 +22,11 @@
 
 ## User Profile
 * `Profile Container`
-  * `PlaylistsIndex`
-    * `PlaylistsIndexItem`
-  * `UserIndex`
-    * `UserIndexItem`
+  * `Profile`
+    * `PlaylistsIndex`
+      * `PlaylistsIndexItem`
+    * `UserIndex`
+      * `UserIndexItem`
 
 ***
 ## Item Search
