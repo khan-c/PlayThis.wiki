@@ -23,7 +23,7 @@
 ## User Profile
 * `Profile Container`
   * `PlaylistsIndex`
-    * `PlaylistsIndexItem
+    * `PlaylistsIndexItem`
   * `UserIndex`
     * `UserIndexItem`
 
