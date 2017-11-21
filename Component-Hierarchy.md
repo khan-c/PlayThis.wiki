@@ -13,10 +13,19 @@
   * `UserForm`
 
 ***
-## Dashboard / User Profile
+## Browse / User Profile
 * `PlaylistsIndexContainer` / `ProfilesContainer`
   * `PlaylistsIndex` // Can be reused
     * `PlaylistsIndexItem`
+
+***
+
+## User Profile
+* `Profile Container`
+  * `PlaylistsIndex`
+    * `PlaylistsIndexItem
+  * `UserIndex`
+    * `UserIndexItem`
 
 ***
 ## Item Search
