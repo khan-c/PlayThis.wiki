@@ -30,13 +30,9 @@
 
 ***
 ## Item Search
-* `SearchContainer` // unneeded?
+* `Search`
   * `SearchForm`
   * `SearchResults`
-    * `PlaylistIndex`
-      * `PlaylistIndexItem`
-    * `UserIndex`
-      * `UserIndexItem`
 
 ***
 ## Playlist Show
