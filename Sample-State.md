@@ -96,7 +96,7 @@
     playbackErrors: ["Error while playing song."]
   },
   session: {
-    current_user: {
+    currentUser: {
       id: 57,
       username: "puppyhead",
       img_url: "floppy_ears.jpg"
@@ -105,11 +105,11 @@
     }
   },
   playback: {
-    currently_playing_id: 2,
-    current_song_duration: 194,
-    current_playback_time: 57,
-    play_queue: [1,4,67],
-    play_status: "PLAYING" ["PLAYING", "PAUSED", "LOADING"]
+    currentlyPlayingId: 2,
+    currentSongDuration: 194,
+    currentPlaybackTime: 57,
+    playQueue: [1,4,67],
+    playStatus: "PLAYING" ["PLAYING", "PAUSED", "LOADING"]
   }
 }
 ```
