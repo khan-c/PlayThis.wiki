@@ -32,8 +32,11 @@
 ## Item Search
 * `SearchContainer`
   * `SearchForm`
-  * `SearchResultsIndex`
-    * `SearchResultsIndexItem`
+  * `SearchResults`
+    * `PlaylistIndex`
+      * `PlaylistIndexItem`
+    * `UserIndex`
+      * `UserIndexItem`
 
 ***
 ## Playlist Show
