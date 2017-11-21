@@ -34,14 +34,20 @@
 |`updated_at`      |datetime     |not null                       |
 * optional: `artist_id` and `album_id` would require another table (or artists and albums could be implemented as playlists themselves)
 
-## `follows`
+## `playlist_follows`
 |**column**        |**data type**|**details**                    |
 |------------------|-------------|-------------------------------|
 |`id`              |integer      |not null, primary key          |
 |`user_id`         |integer      |not null, indexed, foreign key |
-|`follow_type`     |string       |not null                       |
-|`followed_id`     |integer      |not null, indexed, foreign key |
+|`playlist_id`     |integer      |not null, indexed, foreign key |
 |`created_at`      |datetime     |not null                       |
 |`updated_at`      |datetime     |not null                       |
-* `followed_id` references either `users` or `playlists`
-* `followed_type` references either `users` or `playlists`
+
+## `user_follows`
+|**column**        |**data type**|**details**                    |
+|------------------|-------------|-------------------------------|
+|`id`              |integer      |not null, primary key          |
+|`user_id`         |integer      |not null, indexed, foreign key |
+|`followed_user_id`|integer      |not null, indexed, foreign key |
+|`created_at`      |datetime     |not null                       |
+|`updated_at`      |datetime     |not null                       |
