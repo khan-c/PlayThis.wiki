@@ -59,6 +59,7 @@
         id: 11,
         username: "franky_frank_and_the_monkey_bunch",
         followed_playlist_ids: [12,4,5,6,7,2],
+        followed_users_ids: [4,6,2,7,56],
         img_url: "frank_monkey.jpg",
         current_user_follows: true
       }
@@ -66,6 +67,7 @@
         id: 23,
         username: "automusical",
         followed_playlist_ids: [9,5,7,1,62],
+        followed_users_ids: [17,4,124,47,25,5],
         img_url: "robot_dance.jpg",
         current_user_follows: true
       },
@@ -73,22 +75,9 @@
         id: 25,
         username: "blue_jazz_hands",
         followed_playlist_ids: [10,50,38,25,74],
+        followed_users_ids: [6,22,54,24,87],
         img_url: "blue_man_high_five.jpg",
         current_user_follows: true
-      }
-    },
-    follows: {
-      1: {
-        id: 1,
-        user_id: 1,
-        follow_type: playlist,
-        playlist_id: 3
-      },
-      2: {
-        id: 2,
-        user_id: 4,
-        follow_type: user,
-        friend_id: 5
       }
     }
   },
