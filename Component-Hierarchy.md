@@ -13,8 +13,8 @@
   * `UserForm`
 
 ***
-## Browse / User Profile
-* `PlaylistsIndexContainer` / `ProfilesContainer`
+## Browse
+* `PlaylistsIndexContainer`
   * `PlaylistsIndex` // Can be reused
     * `PlaylistsIndexItem`
 
