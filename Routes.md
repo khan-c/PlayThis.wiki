@@ -7,7 +7,6 @@
 * `/user/:userId`
 * `/playlist/:playlistId`
 * `/search`
-* `/search/results`
 
 ***
 ## API Endpoints
