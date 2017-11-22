@@ -32,7 +32,6 @@
 |`song_url`        |string       |not null                       |
 |`created_at`      |datetime     |not null                       |
 |`updated_at`      |datetime     |not null                       |
-* a `song` may not necessarily belong to a `playlist`
 * optional: `artist_id` and `album_id` would require another table (or artists and albums could be implemented as playlists themselves)
 
 ## `playlist_songs`
