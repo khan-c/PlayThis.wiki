@@ -20,6 +20,8 @@
 * `POST /api/playlists` - create a playlist
 * `PATCH /api/playlists/:playlistId` - update a playlist
 * `DELETE /api/playlists/:playlistId` - delete a playlist
+* `POST /api/playlist_songs` - add song to playlist
+* `DELETE /api/playlist_songs/:playlist_song_id` - remove song from playlist
 ### `follows`
 * `POST /api/follows` - follow a playlist or user
 * `DELETE /api/follows/:followId` - unfollow
