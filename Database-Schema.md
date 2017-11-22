@@ -29,9 +29,11 @@
 |`title`           |string       |not null, indexed              |
 |`artist_id`       |integer      |not null, indexed, foreign key |
 |`album_id`        |integer      |not null, indexed, foreign key |
+|`playlist_id`     |integer      |indexed, foreign key           |
 |`song_url`        |string       |not null                       |
 |`created_at`      |datetime     |not null                       |
 |`updated_at`      |datetime     |not null                       |
+* a song may not necessarily belong to a playlist
 * optional: `artist_id` and `album_id` would require another table (or artists and albums could be implemented as playlists themselves)
 
 ## `playlist_follows`
