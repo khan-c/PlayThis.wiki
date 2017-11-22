@@ -35,7 +35,7 @@
 * a `song` may not necessarily belong to a `playlist`
 * optional: `artist_id` and `album_id` would require another table (or artists and albums could be implemented as playlists themselves)
 
-## `playlists_songs`
+## `playlist_songs`
 |**column**        |**data type**|**details**                    |
 |------------------|-------------|-------------------------------|
 |`id`              |integer      |not null, primary key          |
