@@ -8,7 +8,7 @@
         title: "hiphoppy",
         author_id: 5,
         img_url: "dj-avascript/hoppeduphip.jpg",
-        song_ids: [1,3,5,7,54,345,56,234,32,46],
+        playlist_songs_ids: [1,3,5,7,54,345,56,234,32,46],
         follows: 12,
         current_user_follows: false
       },
@@ -17,7 +17,7 @@
         title: "groovy",
         author_id: 16,
         img_url: "wiggly/groove.jpg",
-        song_ids: [9,45,6,2,74,78,89,90,100,32,45],
+        playlist_songs_ids: [9,45,6,2,74,78,89,90,100,32,45],
         follows: 432,
         current_user_follows: false
       },
@@ -26,28 +26,28 @@
         title: "break up",
         author_id: 9,
         img_url: "boilerplate/breakingup.jpg",
-        song_ids: [91,40,52,57,58,73,72,128,9],
+        playlist_songs_ids: [91,40,52,57,58,73,72,128,9],
         follows: 5,
         current_user_follows: true
       }
     },
-    songs: {
-      1: {
-        id: 1,
+    playlist_songs: {
+      3: {
+        id: 34,
         title: "shake it out",
         artist: "wonderboy",
         album_id: 2,
         file_path: "shake_it_out.mp3"
       },
-      2: {
-        id: 2,
+      7: {
+        id: 12,
         title: "rumble in the hood",
         artist: "big homie",
         album_id: 4,
         file_path: "rumble_hood.mp3"
       },
-      3: {
-        id: 3,
+      65: {
+        id: 97,
         title: "magical",
         artist: "taymor lift",
         album_id: 9,
