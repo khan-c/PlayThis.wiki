@@ -31,23 +31,23 @@
         current_user_follows: true
       }
     },
-    playlist_songs: {
+    songs: {
       3: {
-        id: 34,
+        id: 3,
         title: "shake it out",
         artist: "wonderboy",
         album_id: 2,
         file_path: "shake_it_out.mp3"
       },
       7: {
-        id: 12,
+        id: 7,
         title: "rumble in the hood",
         artist: "big homie",
         album_id: 4,
         file_path: "rumble_hood.mp3"
       },
-      65: {
-        id: 97,
+      6: {
+        id: 6,
         title: "magical",
         artist: "taymor lift",
         album_id: 9,
